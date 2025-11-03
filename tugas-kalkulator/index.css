@@ -1,0 +1,107 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* gap: 20px; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.kalkulator {
+    width: 270px;
+    /* justify-content: center;
+    align-items: center; */
+    background-color: grey;
+    padding: 20px;
+    border-radius: 5%;
+    height: 52vh;
+    /* box-sizing: border-box; */
+}
+
+.tampilan {
+    width: 80%;
+    margin-bottom: 10px;
+    margin-left: 16px;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+/* td {
+
+} */
+
+.tombol{
+    padding: 20px;
+    margin: 5px;
+    border-radius: 20%;
+    background: linear-gradient(135deg, silver, white, silver);
+}
+
+.tombol:focus{
+    border: 1px solid skyblue;
+    outline: invert;
+    /* border-width: 2px; */
+}
+
+.operator {
+    padding: 20px;
+    /* margin-lef/t: 5px; */
+    width: 30px;
+    height: 30px;
+    background-color: orange;
+    color: black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.operator:focus{
+    background-color: white;
+    color: black;
+    /* transition: 0.3s ease-in; */
+    /* box-shadow: 4px 4px 8px grey; */
+}
+
+.sama-dengan {
+    background-color: blue;
+    /* color: white; */
+}
+
+.sama-dengan:hover{
+    background-color: red;
+    transition: 0.2s ease-in-out;
+}
+
+.reset{
+    width: 80%;
+    /* margin-bottom: 10px; */
+    margin-left: 7px;
+    /* margin-right: 20px; */
+    padding: 10px;
+    border-radius: 15px;
+    background-color: aqua;
+}
+
+.reset:focus{
+    background-color: red;
+    color: white;
+}
+
+.nama-kamu {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    color: white;
+}

@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px 40px;
+    gap: 40px;
+}
+.lampu{
+    width: 200px;
+    height: 200px;
+    border: 2px solid;
+    background: red;
+}
+
+.lampu{
+    opacity: 0.1;
+}
+
+.lampu.menyala{
+    opacity: 1;
+}
+
+.lampu.shadow{
+    box-shadow: 0 0 30px currentColor;
+}
+
+.lampu.besar{
+    transform: scale(1.5);
+}
+.lampu:hover{
+    transition: opacity 0.3s ease, box-shadow 0.3s ease,
+    color 0.3s ease-in-out;
+    animation: berkedip 0.5s ease-in-out infinite;
+    opacity: 0.6;
+    background-color: aqua;
+    box-shadow: 5px 10px 5px black;
+}
+.animasi-kedip{
+    animation: berkedip 0.5s ease-in-out infinite;
+}
+
+@keyframes berkedip{
+    0%,
+    100%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.1);
+    }
+}
